@@ -1,1 +1,2 @@
-Dies ist eine Sidebar
+Dies ist eine Sidebar!
+
